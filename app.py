@@ -11,8 +11,8 @@ app = Flask(__name__)
 PORTFOLIO_DATA = {
     "name": "Shreya Kumari",
     "tagline": "Creative Designer & Video Editor",
-    "email": "hello@shreyakumari.com",
-    "location": "Noida, India & Remote",
+    "email": "prakashreya30@gmail.com",
+    "location": "8448121188, New Delhi, India",
     
     "social_links": {
         "linkedin": "#"
@@ -20,9 +20,9 @@ PORTFOLIO_DATA = {
     
     # Google Drive Links for each section
     "drive_links": {
-        "resume": "https://drive.google.com/drive/folders/YOUR_RESUME_FOLDER_ID",  # Replace with your Drive link
-        "videos": "https://drive.google.com/drive/folders/YOUR_VIDEOS_FOLDER_ID",  # Replace with your Drive link
-        "graphics": "https://drive.google.com/drive/folders/YOUR_GRAPHICS_FOLDER_ID"  # Replace with your Drive link
+        "resume": "https://drive.google.com/drive/folders/1p_xvWKCCFprw3eY5PVouyKG-kJzGpZP7?usp=drive_link",  # Replace with your Drive link
+        "videos": "https://drive.google.com/drive/folders/14p-TzaWUW_ubPeVPUTO_-4ESsP350KHp?usp=sharing",  # Replace with your Drive link
+        "graphics": "https://drive.google.com/drive/folders/1dMI2P-i1v21eBqCaC_V0yDpbyvDCBpFn?usp=sharing"  # Replace with your Drive link
     }
 }
 
